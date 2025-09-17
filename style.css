@@ -1,0 +1,19 @@
+
+:root{--ink:#111;--muted:#555;--rule:#e5e7eb;--link:#0a58ca;--maxw:880px}
+body{margin:0;font-family:Inter,Arial,sans-serif;line-height:1.7;font-size:16px;color:var(--ink);background:#fff}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.site-header{padding:32px 0 8px;border-bottom:1px solid var(--rule)}
+.brand{font-family:Georgia,serif;font-size:34px;margin:0}
+.subtitle{color:var(--muted);margin:4px 0 10px}
+.nav{display:flex;gap:14px;flex-wrap:wrap}
+.nav a{color:var(--link);text-decoration:none}
+.nav a:hover{text-decoration:underline}
+.section{padding:20px 0;border-top:1px solid var(--rule)}
+h2{margin:0 0 10px}
+.about{display:flex;gap:20px;align-items:center}
+.profile-pic{width:120px;height:120px;border-radius:50%;object-fit:cover;border:1px solid var(--rule)}
+.inline-list{list-style:none;display:flex;gap:14px;padding:0;margin:10px 0;flex-wrap:wrap}
+.columns{columns:2}
+.small{color:var(--muted);font-size:.9rem}
+.site-footer{padding:20px 0;color:var(--muted);border-top:1px solid var(--rule);margin-top:20px;text-align:center}
+@media(max-width:700px){.about{flex-direction:column;align-items:flex-start}.columns{columns:1}}
